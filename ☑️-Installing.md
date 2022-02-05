@@ -1,0 +1,1 @@
+Download `ygui.js` and insert it into your HTML through a `script` element.
