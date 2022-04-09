@@ -2,7 +2,7 @@
 - `fields`: An array of field objects (see below).
 - `container`: a DOM element which the GUI will be inserted into.
 
-Returns an array of the input elements created.
+Returns an Object, with each input's `id` as a key, and the DOM element itself as the corresponding value.
 
 ## Field objects
 Structured like:
