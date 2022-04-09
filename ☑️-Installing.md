@@ -1,1 +1,1 @@
-Download `ygui.js` and insert it into your HTML through a `script` element.
+Download [`ygui.min.js`](https://raw.githubusercontent.com/yikuansun/ygui.js/master/ygui.min.js) and insert it into your HTML through a `script` element.
